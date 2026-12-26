@@ -77,3 +77,9 @@ sibling checkout of this repo (`../madang-story-art/narration`, override with `N
 After a run: commit and push here, then purge the changed `index.json` files on jsDelivr, e.g.
 `curl https://purge.jsdelivr.net/gh/Spoof14/madang-story-art@main/narration/<storyId>/index.json`.
 Clip filenames include a content hash, so old clips are replaced rather than overwritten.
+
+Six stories are read by the ElevenLabs voice "Nara" at 128 kbps instead: eternal-shirt, a-lucky-day,
+gift-of-the-magi, last-leaf, selfish-giant and happy-prince (`scripts/generate-narration-elevenlabs.mjs`).
+
+The apps play narration from `https://art.larshoeg.dev/narration` (Cloudflare R2). After pushing here, run the
+"Upload story recordings" workflow in countryCapitals with the story ids.
